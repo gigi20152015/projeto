@@ -1,0 +1,289 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Sabores - Mini Salgados</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link rel="stylesheet" href="{% static 'carrinho.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Da Casa Salgados</h1>
+    </header>
+
+    <main>
+        <section class="flavors-list">
+            <h2>Pequeno no tamanho, gigante no sabor!</h2>
+            <div class="flavor-grid">
+                <div class="flavor-item" data-id="coxinha" data-nome="Coxinha de Frango" data-preco="0.65">
+                    <img src="https://thf.bing.com/th/id/OSK.4b75a146f4050172c1f7b90b4b22014b?w=200&h=126&c=7&rs=1&qlt=80&o=6&cdv=1&cb=thwsc4&pid=16.1" alt="Coxinha de Frango">
+                    <h3>Coxinha de Frango</h3>
+                    <p>O clássico que nunca decepciona, recheado com frango desfiado e temperado.</p>
+                    <p class="preco">R$ 0,65</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="bolinho-queijo" data-nome="Bolinho de Queijo" data-preco="0.65">
+                    <img src="https://thf.bing.com/th/id/OIP.-lRM0sP3-wnmy9LD6yZ4aAHaEA?w=305&h=180&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" alt="Bolinho de Queijo">
+                    <h3>Bolinho de Queijo</h3>
+                    <p>Macio por dentro, crocante por fora, com um recheio cremoso de queijo.</p>
+                    <p class="preco">R$ 0,65</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="kibe" data-nome="Kibe" data-preco="0.65">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.HJ-27sMNJIzHsuArd0PvfQAAAA?r=0&cb=thfc1&pid=ImgDet&w=203&h=145&c=7&o=7&rm=3" alt="Kibe">
+                    <h3>Kibe</h3>
+                    <p>Uma receita tradicional com carne moída, trigo e temperos árabes.</p>
+                    <p class="preco">R$ 0,65</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="camarao-empanado" data-nome="camarao-empanado" data-preco="2.50">
+                    <img src="data:image/jpeg;base64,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" alt="camarao-empanado">
+                    <h3>Camarao empanado</h3>
+                    <p>Massa delicada com um recheio suculento de camarão temperado.</p>
+                    <p class="preco">R$ 2,50</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="empadinha-frango" data-nome="Empadinha de Frango" data-preco="2.00">
+                    <img src="https://thf.bing.com/th/id/OIP.BO8IM89zqaoBQA1C_YqG4wHaE8?w=249&h=180&c=7&r=0&o=5&cb=thfc1&pid=1.7" alt="Empadinha de Frango">
+                    <h3>Empadinha de Frango</h3>
+                    <p>Massa amanteigada e um recheio cremoso de frango.</p>
+                    <p class="preco">R$ 2,00</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="mini-pizza" data-nome="Mini Pizza" data-preco="1.70">
+                    <img src="https://thf.bing.com/th/id/OIP.HSyacgmE5phpqvTtqLjIpQHaEK?w=299&h=180&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" alt="Mini Pizza">
+                    <h3>Mini Pizza</h3>
+                    <p>Pequenas delícias com molho, queijo e orégano, ou outros sabores.</p>
+                    <p class="preco">R$ 1,70</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="bolinho-carne" data-nome="Bolinho de Carne" data-preco="0.65">
+                    <img src="{% static 'images/bolinhodecarne.jpg' %}" alt="Bolinho de Carne">
+                    <h3>Bolinho de Carne</h3>
+                    <p>Recheado com carne moída bem temperada e macia.</p>
+                    <p class="preco">R$ 0,65</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="mini-churros" data-nome="Mini Churros" data-preco="1.00">
+                    <img src="https://thf.bing.com/th/id/OIP.AAK18A1ywD3WzOiLeX1dxwHaER?w=293&h=180&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" alt="Mini Churros">
+                    <h3>Mini Churros (Doce)</h3>
+                    <p>Crocantes por fora, macios por dentro, polvilhados com açúcar e canela.</p>
+                    <p class="preco">R$ 1,00</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="churros-de-nutella" data-nome="churros de nutella" data-preco="1.50">
+                    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSEhIVFRUWFRcYFRcYGBcaGhcYFRcXFxUXFxcYHSggGBolGxYXITEhJSkrLi4uGCAzODMtNygtLisBCgoKDg0OGxAQGyslICUtLTUvLS0tLS8tLy4tLS0tLS0vLS0tLS0tLS0tLS0tLS0tNS0tLS0tLS0tLS0tLS0tLf/AABEIAPsAyQMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAFAAEDBAYCBwj/xAA+EAABAwIEAwUFBgUEAwEBAAABAAIRAyEEEjFBBVFhBiJxgZETocHR8BQyQlKx4RUjU5LxBzNickOCwnMW/8QAGwEAAwEBAQEBAAAAAAAAAAAAAAIDAQQFBgf/xAAuEQACAgEDAwIEBgMBAAAAAAAAAQIRAxIhMQRBURMiYXGR4QUUgaGx8DLB0UL/2gAMAwEAAhEDEQA/APO4ShOmXkH6LQ8JBMnQaPKdcpINs6SlcpLAsdJMkgLHTJJIAcFLMmSQYPKUpkkAdSlKZJBo8pZjzXKdADkppTJIAeUpTJIMHlG0DRuVqI5uwDSSSQVEkkkgBJJJIASdJMg0dJJJYAkkkkAJJJJACSSSQAkkpTSgB0k0pICx0kySAsdJMnWgMjcoIjEoI5ewHSSSQUEtGOx9QWfisFTcGNe9lTEMa9jXNa4F7dW91zT5hZxbjBcEoYztK+liaYqU/s1F2UkgEjB0ImPFXwY1O7PK/FetydMo+nW98g6l2KquZ7VuJwTqMhorDEM9mX3JYCbhwAmCBYq1X/06xTCwPrYRpqf7YdXAL5iMsjvajTmgfCKIp0+J0WT7OnjaIaJJgNOLaPOABK9G7V46lVxHCRTqNfHss2UgxmfSgGNDY26Jp44xbXyM6XqeozQhO+dV7caVa+oGpcG4fUNfBYdrDVDYo4mrXH82r7RgDaYbDACC6AASbIMexT292ti8JRq70n1TLTye5rS1h8StLwjheHZxLF0w1oNEPOEaXuEVmOb7ENJdLzOxmUB4bSa7DVi92DzF13VnVftANoNNrdRM7HeUkku68nZCO70SlVR53dyXxb28rzsjQ4J1bB1OHYN1Om32mUV2mnSeXF+Je0nOQSZZEEHSFRezEcSwtdmSm59OvRyuDKVMMYW1/aOc9oADYaJnkE2FzfaOEh7w+DTDXDNdgxTsv3wDA0FtAEKFWoMJiQ2crsTRFSNwG1y0HpmE+IC1y+n2CPTJratVr3V31u3547X8DvB9imyXVsbhfZiATSr0ycztG9+ALZjN5ymOYzvG+GOw1d9B5BLCLtMhwcA5rgRsWkHzW17ZcP4ZTw1B2Cqh9UkZ++XEtykl1RpP8t05bW1NuQPtjUY3iLnVGGowMw+ZgdlLh9npWzQY9EkopKjMU5Nqdyaals4pP2tfzYE4XwqtiX+zoU3VHbxoOrnGzR1JWl4/2IOEw7HPe6piKj4bTpiWtaAS8m0ujui0fe3Wy7L9ueGBgosb9k5Ne0BpPM1BIPi6Fou0faFmDoDEFjqrC4CaZaYDph0kwWyItzC1QVHmZvxHqPVUVClfHd/r/wAPAcVgqtP/AHKb2Tpma5s+oUC+g+zvaDD8RpOdTBIBy1KdQCROkiSCDsV5t/qj2apYV9OtQbkZVzBzBo1zYMtGwIOm0JXClZ1dN+Jepk9LJHTIwqSSSQ9SxJJJICxJJJkBY6SZJAWOi8oOisrCWQFpJJLSolruHdtW0cR9sGConFezbTdVz1u8GsbTEsz5B3WN0GyyKSeM5R4I5+mxZ6WRXRp6Paqiz22Th9ADEvDsQC+u72hBc4QTU/lnM9xlsLuh2qw7HMczh1EGm4OYfaVyQ4EEFxz964FjZZVJDySbtiw6XFjjphaXhNr/AGa0dts1UYirg6D8Q1zXCqDVZ3mQWFzGvyuIgbXi6hf2rY8mpWwOHqViZL5qsa4/mfSY4NcSbnSVmEka2OsEFxfjl8eOePhwbBvbtznUqlbC0atWjHsnzUZlDXl7G5GODYaTAtoAo29tMjHso4OgxlVwNZrjUqCqGh2VpzuOUAumWwZAusmkjXIz8tj43rxbrzxdc7rwzSntFhYgcNowbmauIJkTo7PIF9PDkhPHOJuxNZ9ZzWsLsoytmAGNaxoEkk91ouqCSVybHWNJ3bb+Lb/lsStUOI1mU30W1HCk+M9PVpghwOU2BkC4gqqkssaUYy5R6r/otQinianN9Nv9ocf/ALVb/Wqqc2GZtFV3iSWD3R71R/0m402jXfhqhyisGlhNoqNmB/7A26gDdaH/AFSr0KjWYYhpriHtcSB7NriAQb/jg207k8lX/wAnz05en+I6pcfav2PIEyvVcEYcQ1wDTBLoGlj759yjOBfEhszyIOulhpopHvRywktmVUlJWouYYc0tPIgg+9RygcSZOmQYxJJJlpg6t/aQqaSyrMe52kkkgoJJJJACSSSC0BJLQ8G7I1q0Od/Lb1EuPg35wthgeyOEpEEsdVcL9479WCx8ErkkcmXrcePbl/A80wmEqVTFNhcd428ToNN0Tp9mMSROVo6FwnwXqAqsacoDQDsAPr/CFcY4iwBzM4aSCJudZB0jqpvKuxy/nskn7Y0ecY/hNaiCXtsIBIIIkiYtvseqqNpOM20E3t6TqegRynQaHD8TSSJ2PPppsEXp8KpNeHNgTEg+bgOkkmR7lvrRXJV9VJLtZiTI1CMdneHirne5riKeU20u6ORk7x0K1tHhtJ7orUswMkOmY5WV+lwyhg2VHhuVpyuJHe+6ZEhxsLnRYsqkthMvWe3T3Mb2gwzmg+zblae85xidSAJMkkkzaIhZr+JVvauqudUquLhL3SSHNAF3HcANF+QRXtPxZznmMzXl4LSCWgC4IJ1PK2veVDDcOaGnM8unvWO/Myb6/rzXTj2h7zz8rlKft+pp8NxqhXaWVGZJMwdNjMotw3AxVJYbNcGtEcrOidrz5arFYbCB5yi7iCBfQ7EdQt52YoOa1od97cnreBvvvdQyp1a/UeLUVTB/bvDfy2PcZfmI3uI92yw5C9pxj2Mpve8S1jS4jmAJjxXjVV0kmAJJMDQTsFPp37a8HpdFk1wargiSTlMug62JJJJaYJJJMgwlTK//AAbEf0ne5N/B8R/Sd7kG+rDyvqUUle/g+I/pOS/g+I/pOWG+rDyvqUStf2F4K14diKgBDTlYDzAlx94A81nTwfEf0n+i9D4FhPY0KVImLZ3dXOkx5SB4BJkbS2OPq86UKi+S5UxcWYIG528/dqo6LapE/hnewvBtC7rYimybeJMRHP8AyUL4jxmBY2kxqBcjQWG3VcD5uTv5HBGLfCCAa7PZs912RsXN4kzoBzO0GViOL8Ua90mwENMawNSBzPyRmljTULml+rILdzNjeNLR5nzzmO4YKb5JOQk5pGY+U7roxyhel8jaJK2LjD8zWvawsY4g05mQGi/rIK44eIbmNV1MgyCbtj8WdpMkRyIVfFVASckwDAnYCLXHgdtrWXB4d7UO774t3RrMSfLX1C7Nr3IJNqlZrOF8VrExAqi9wHMiNDDpBB2grW8Toe1oFrtxBj0WY7NcNdSAzOJgWBMwHQb9VsHPa1gLjYCSejbkrkm4qTcBZ6lV8nkfaKmz21SlJIpu7pbGog6ne5v5dVUoYthJc/NpfSdhJIgHUGwlWcPgK2Jquc1sZ3kvJjIJJJ11jkFocN2QLSAHU3AkT3HdZ/EQfCefJdTypKmPoSd2Uuz1SkcpaQHydyJbIGaN9DY81t8HSLS23U7RPxCGUOACnB9iyebevQhE2GqCTkJA/wCv11XNlzWqSMpc2WePsBw1dpMfyzLvC/wXjpK9E7YUMVXphtFpyfjYIkx90310232WHfwfEDWi/wDtKfp17bO/o2oQdtblKUlY/htb+k/+0pfw6t/Sf/aV0Udfqx8orJK1/Da39J/9pS/htb+k/wBCig9WPkqpKz/Dq39J/oVz9iq/03ehRQepHye4/ZWcgl9lZyClTgJtj4+2QjCs5J/srOSmC5rVmsEn0GvosBWxm4VnJAuLE0nOAE2JbI5gwP36Io7igH4diYEk21sB1Cp8YLazIGZj9ifdI13I80uRe0vg1Ke5isZxOJA3G43kRr1EIX9qI70gkGGxHiSBo6Ov+O+NYI0dTf8AMCTy3Bsbm3ggmJxECN77nfWB5BcuPCew8iSL9LFBlRhYTZ0OP3W3gajUarX8WfTDIHem3wusPgOGYiuAWNhhFiTlBOpFpJ15bLcHgLyxo9pmqtbBfBuZ/Fc97LvN780ZsS2EWRN7meyRmBczYiR00I0ixtE3lXsOaFO82zNgt1dA1Ik5TfSeaJYfs6+xqVB1DRYgyC3MTPIac1zV7OARJfqY+7FwTB7t7gb9PBHK+WV1w4TCnD6tNrXOJsLm+5FgBtYaKpxvjsUXZQCXDKGmCO9Yk8wASs52lxwwxFEWJEkcwbtM+vmChuExTq7gHGw5aQYkD01hZHFOlJ8EfZKW25oeFYVpaJcbCYmG7SAN785stFRrMYBMnXfXTb58kFwVNoAEwPf9WRVtJkABwnQ8hrJk+IXPrbb3GnFeC+zFU9nlsjmTpHxhTiqdWvafqEJdw9tiH5nRNyI+re/zVevg6rT3dNuoW6pIT04sO98k3B8rR4TopaNVoMFsHUkiQZ5nn4wUCwWIqsAAaZMiJ68tkToYk5gKnTX9vqyZZK3JTxdgy2kwj7o6j61C5OHZ+UKrhqwa4a5Z8YH1dHm4dkTr4r0+nfqrY8zLHQwScOz8oXJwzPyhGmsA2Cr4vDCC5u2o6c1eWGlaJqTBn2Rn5QhP2ZnJHEHUi2NvcNpIbW43RboZ8EPr9pD+BnqpvNBDR6fJLsHsVWyi1ydPmhmcl0TqJJ38wk6pUyj2ln6u6cm+X6qMjv2Auct+o0H7BSlkbaXxLwx6URkvmS8NBEjdwHQbmATuJmBuofaQ25ETcl0EkmCSOenorLiAGuIJgDRuvLYRdDMUA6XEi8zvPWFspFYRB3Eq+ak7u5odl2c2HCL7D7283EwsZW4Q11dtGXMzOvfQXJI8gVrcaMpLHN7saREdYFwRa/RV+E8E9viWmTkpiahte0Bkjn8HdFmPJ3LONRZrcDw1jGtJs0DutG0CAPQj3q7TqTGwEeDQRN1WxlcOcGA94i0RaLk+kpzRIa/I0WuSTESYEnnrI/Zc8pOTvsKo7blppcGkiLmx2O8zO6l9i1xM2tqSDIFwY8EGbinE5HPMiBaIMzcxewVrC90E5jbe0m4gXWOcU0qB43V2DO1fZ2niqZEBtRv+28C4ibE6ls6jmvPOCvDTezhaNIO4IXq9OrI03meXzXnvbikKeKYWiM7J2hzg4yTG9x7lbFPWnAyHslYbwmaM0gWi3WZN/q6s0rA6yBJHTwiCIvO1lm8JxK15nUb6bR81fZxcAOuIvqI5AEc5/XwXP6Uk+Dqb8MLPmdQZIgTFrQB5FSjF/iDiL2vY3FpNzbZBavFBnDGkDeZhxB2g2zWnpK74dxBuZrd77GJEwCCNdB5dVrxPwYmH8PjJIbaDzE6Ei/I29FfYGHQ6dRH1og9MsMnQ+djodNSLH3aqWiY1MzPPQnbaLKdNE5JMNAgb7T1hGuH1/wCWwT+Eem3uhZOtiCYi9rk2ttP1yUmC4kQQJ6Lu6OSxyZxZ8TnE1GO4g2mOuwUtJ5bRLn/eqWA5DdB+GYf29WdQDc9BoPX9Fju1PaupVxTjQfFJn8unpBDTd/8A7H3Qu3JlaTaIQwa3oX6m9hB1mMF2rxDfvhrh5hd//wBMfye9cymi8elyIoVOLN/C2VJwTGOq4qiw2aajZ6xePOI80DDlLh6ppva9h7zHBzT1aZHvCWEIxd0dc22mj0XF1IrlrrEX1/NMO8NvJQVahEwCdQeo11/6oqylSx1FlamclSLdJ+8x3MSNeniEC4jRqUj/ADaeXQAi4MREO8zreyzNjcLkuObOfFJS9r58DYjFh1iWxF9rjYRY6aBDjjWjaBNyCZ3kybC1v8qtjXEGSY6Rz5hCH4vwB95m3luuXU5vUjsjjpUW+J4wvLWsBLzAaLySbNFitbhcuGoim372ro/E46nwGgQHsfhC6o6uQQGd1nVzh3iPBojz6LR0GAuLo5gdedvPXwRJNVFdzJtX8hsPQLJqHvVDOUaQB020K5DHNBGeSWu0zam88nW8wu8RXytIP3iQBJ0M6mNBdPQw5uKrmkiQSLB3eMGdibD1TRS7f37k233KWCokZnmJ120mAACnNaRlJsd+XOPQCOqsGk6bAATEbOPjtb4KrSALzGl41sB4/FcsouO5ZOy0xwa0yfjr1NheFgv9S6pqVKFOm2XNa9xi7oOUDS4Fj42W0ZXEkE2IMiDoNbz081ly/wBpVLw0mQIzf8QAYgWBINtJK6enfp1Mjkhr2A/A+DYgx7Uhrb21NwdYsJIGsnotVguD0YDS3P0Jl3QEiDboIXbHOsBHWNo+ZjXkiGEAPdmTqYmDO5I1v7oSyzym7/gooqKo7fwSi4BppDcAQP8AsRbmdVCOz1GSGlzCCYIsBMGBy3t1VyXwcmgIHht6X96kqMLQA43INxOv1+qFNvZkm2nsB8Rwl9JodT74A03kXkcz09FXw785DXFwM94ER5X38uS0mCBtJmRp+hWK4njfZ4qq1w0ywemVsfqE9XwbFuWzNBiHtpi3KLKjgHl7srO84mAOpU/DezeMxcEMNKmfx1Jbb/i3U+kdVu+A9m8PgGl131Dq90STyaNGj6JVcPS5JvU9kSzdRjxqk7YH7Q4kYHB+waf51cESNWs/G7pOg8ei81dQyixCJ9peKnE4mpVLu7OVkflbYR01PmhzaoGg9UZsjcqjwjq6bDoh7uXuyDK86hS+w6lduxA3TfaEilJlmokWS+yeysUsGSbkeSt0MEOXuVpZYo51BsLdiuJFrjSJibsPXdvnr5FbxmOkQ9oI3tI9CvOqdKCCLEGQeo0Wq4fjc7Z3H3gjH1D4Rz58C5Jsf2dwla7Zpn/ibebTt4QsvxLsDXJJpVqb+WYFh+M+oWqekK7humU4d4/QSLyR4l9QXwnglelh203MILQScsEEkkm411K6OZkF0Bomzu6bH/kLTtPJF2Y9wVhvFDukeLHJ2m0b6uRcpMzFbGN9qHthxGfU+AnQ+IUuGp5yXEmTec1rHcHaZWiOJY77zGHxaPkmIokQaVOD0+SR9NbvVsb+Ypf4gGjj5DZAAsSeZm/nIVSuRmOWYm86xBtbwWpOHw5/8Tff8D1XP8Pw1/5Tb63d81r6WUmrapAupiuEzzvjuO7zaYBByy4SDYnu69SpMFSAAbbqIP6+JW7dwXBl2Y0GEncyf1Ks0uH4ZulCn/aPimn0jkq1IF1kV2ZhxRk3IA2aD73HfwV6mbANBO4AB9ba6e5bSmyk37tNg8Gt+SnGJjT3Ij0PmX7fcSXW+ImUw2GruENpVNdwR+uyut4HiHxORgH5jO/IT+qPfaUjXKtHo8a5bZGXUzfCSKOE7ONb9+qT/wBQB5SZV7DcJwtJ3tG0me0iM5GZ8DYOdcDoFyah5psy6YQhD/FEJSnLll6pi+Sx/bfi5ZSLQe/Ulo6N/EenLzRbifEGUmOe90NaJJ+t15NxbjBxFV1Q2mzR+Vo0AH1cqefI1GkX6TApSt8Iq1Tl0UJk3JhcurXsPM6qVtMG7jC4KSPZtshOvdBPipPslTkpswJimNNUV+y9femjJiSdF1lNo29V056iaxx0HmVI3DDcyuU0jdW+gpMLiHsdmb5jmEi0DRQVa4Gp9FqvsFI1GFxgcJCsZpWGZxF1My3zncLRcO4oyqJBg7jcK29WznnjoLJSoW1V3nC1Mk0StKka5Vw9dioqJiNFgFSNKqCopA9UTJtFoOXbXKqHqRr06YjRbDl0HKsHLsPT2JRYBXUqDOkaq3UZRPKgxWKawEkgACSToANSVS4hxNlJpfUcGtH1AG56LzztDxmriiWz7Ojy3d1dy6D9dlllSK4sDmxu1XaF2JdlZPsmm3/I/mI5ch9AC2iZvYc+asscwHuNk6Sd/TVdGmCZcfJckpts9SEYxVIrB4Fm+q7ZRJu4nwVv2AAmIC5fUj7vrslvwNY/sgBe3RF8w+oQNlNz/u35k6eXNE/Yu/OFqaROVsJ1MSBqVTqY87BVQJuO9+vyTGna5jw19Unp1yMpJ8Cr4lx1dHQLgSenU/BSU6PIQNyUnBvV1/JMqXBpw1gdtJ66LoDKZzEEfl2XDqh09wUbnHYLQDmF4zBh2nP5otRxrXXBBWMDeZ+vBE8DiGNs8Q134vynY225+XJCirJzjtZpxWC7FRZ+q97NDI28OYK5bxNw1H15JkpIi0aUVV22qs8zig+v3UzeI/Uj5pkI4h8VF22ogTcceXvHzUzMS48vX5J0mI4oNiqn9uhtGnVdp+h+MK/Q4UT99x8P8fNUUJMlJxXLHfjAN0E4t2mFMljGlzxYzLWtPUnfoiXGeKUcG0tpgOrkd0akT+J52HTU+8ee4ljnEl5JJMnqSZNvFJl9m17lungp7tbEWP4m+q7M453bbNb0aFAaZdrPh+ytsoR0/X68E+cAd28b/M/5XM2d6SRC2kRaQPrdcipGkeJ+Gw96mDS88/cPfqpqPDy47u6aNCW0uTSoCXdfGQP3Vqjgy87nly8gi1DhrRd5E+v7K0yu1sBonkBc+ZWW3wKU6XDOeo2/ZT+zZ+X3qTOTqY6D4lQZB9T8ktoKM5ScWlxEjYK7Qx4jM4fU/ohQr3dPIa+JPyUrXyxvOdPNdjvuRSXYMxmvMk6CdPNcOpO09AhgeWm0juiPOPgr2Fx9u+JH+dR5LHjXKN1tcnbcLN4n65pOpNESZPIKcPa/R0/8ZP6+KRoZRJIA6WHrrqFJ2uR1K+Cq6RaI95HX91G5jth58vLZTOeG/dn65c1G8Pd94xawPwaP1K1DFJ+JqUfuP8Wm7f28k9HtB/UpEdWmZ8jBXb6Y2GYzqY/wPeqtbCc9TsPmqqS7kpQvgK4fjuHP4o8QR8ERocYwp/8ALS/uask7DEWiP1KmZg+YA8VRZIok8MmbejxjCD/y0f7m/NXWdocK0SHg/wDUE/oFgGlrfutk9RZTik533vTb0Q89dhfy18s2VXtrTH+3Te/qYaPU39yG43tLiaojMKQOzJLvDMb+YAKE0qMfXx28lI2dG/XwH1ZTl1LfA8emhHtYzWnYETq46nnJ1XLxsL+Hz296lDSevub5nfyXRpiQNTyGg8lzOSOhJlVrS7r+nrupRhhvc8gPgr1PBuN3GApswbZsTz1PXTfRbuwboiw/DyRmfYbBWmuDe6xu1429ddrKF7SYmSfkTE8tE9UgauAtbW53PhO+iXZGbs6MmZmIiB89lyXBgP1+5VDEY28adI+r+KlwnC6ta7u6w7nU+SzTKQOcYnFXGkmGCfBc+zr/AJD71qeHcNp0h3W33J1XCdQSIPPfAD4n2TE5qJ/9HaeTtR5ysvXwj6bsr2uaRMTvyg6Feqlqr4rBsqNyvaHA7FXUmiMc3k81p1TF7yIE+W/kpKkZbGIPvEft7kf4j2VIvRdI1yOPl3XbWnVZ3GU3NBY9rmkGYdrB1IO+gWxas6NSa2OA8gTMcvDT5+qtUuIOJvcCB5n9eSpPMkcv3M+Oq6oQZItBcfQGPgnfAvcKNxTCe7rpr6mdfRSHWddwIt6fNBGNAkkWiR5fXvUmGxLxvM8+SWWKL42NjlkudwuRtz2C7bh7SYaOW/16qtRxzdND5XPQqakQfvH1XNLHOJ0RyRkKoG/hA8d5UQwpJ1PhvHyRCnhwdD6fNTNa0aCfO3mVLVXA+wMp4PkPG/x+CkLWgwL+GnmUQ9lm8PRv7pn0WAXv7gs1WYVACdb+5vmTr4KQMBtqeQ0/fzUrGh1vdHmpm0w2w35fNbpbFsjZhp1IA5BS1IbZjRPy3MX2XYpmIEAfDqf3XBDQLXt4DzKLjEN2cAOI7xPWE8ADkNyT9E+ShxOLAF46cvIalUm1KlV0MBJ9/wAmhMtUjG0izWxobaY5T11hvzUWGw9Wue4IG7j8T8kV4d2cAh1XvHlt5nUrRUqAAAhPpSOeefwCeHcCYzvO77uZ+ARcU1KAnhac0pXycBqpZeqIIfC0yLL0Ji1dwkAqEiEsVXG4GnVGV7Q4dfhyV8hcEIGUmjFcR7LOac1E5gJ7jje/J3z9VnTRcwua8FruRET4c16o5iqY3AMqjK9gcOvw5LVIvDN5PMas+4D9SnY7K0nQiAtRxHsuW3pHMPyON/J3zWZxmHcw5SC03lpEH97bp1TKpp7orTJlWaOJIFzb61TMiL9FVxFW9tk+q9hNKW7CD+KGOn19Qno8YjWfroh9SpNrBctLBpcpJRi+w6lJdw4zihd+IjxRHDVWmO9mPuWSBk/UIxw11p5eilOEYqysJORoxA0gnoF3nG3Ly9UNw1UauIsD0AUeIx4P3b9dG+W5XK1OTotsi9WxMCZkegQyviy4wJJ0Fpn/AKt+asYXhVWsQ5xyt5n/AOW/ErS8O4Syl90X3cbk+apHEluyM8yWyAmB4E95zVSQOX4vM7LTYPAtpiGgAfWp3VhjQF2CmvwckpuXJ0xmgGpsEqVSQ8lhaG1zRaLl7j7QMYS1wbZ2bWbbpgnOGDXy2hL/AGhc0ufWDTVLxVeQ0O7l6bXG2zZGwZZMWNXkDHHVa/v8kRx1LLnzOy5c8hhszJTqZzJnLlqtPPW1rrFYpjBUMlzqYqSwSHE02VH6x3WxSf3iNtLiZqWAovDSKZa1jA3JmflqU3ClSbfNMNFNrS0zN55oVgMVTe5zHUI72WqZqwTUxXsQGfzLN9jinSBb+Z0hdGL0cq1Q3X6lVih4e3y/v0CZqtLntaSSwjMCCCMxeG6//m7loDoQTD7Ac0+GNP8AmllPI4VXU395zpex73uABJAANXNIA/3Y2MSSp5IpS2Oea0ypEsJQugklRI5hckKQpkGHGVcOapiExQBWcxVMZgGVRlqNDh128DsiRCjKxjxk0YvifZVwBNE5h+V2vk7fz9Vk8dhiw5XNLXciI/yvXXKlj8JTqNIewOHUIU2mdCyWqZ5VVaAIAuoGtvYorxvCsp1IYIHKSf1KGUwumFONmyXuJWDn6K8yrltqeQ/RQ8PpBzhInzK2/BuH0mgEME89/ekm0h1kSWwCwHDK1XVsDm6w9N1p+H8DYy57zuZ0HgNkRaI0XZcVFyslLJJnTWALuVwFNSaEpNsYBdBqstaEzmhbQmoghB+0B4g5zhQcHUnN2cxr2k5C/wC8QZzNdBEw15HQHITFNF0UxZnjlqpP5kPZitiwX1MY9jNcjWlpPeMmW0yRAgBoPM8yTYc9ntM4ptEF2VuVmWC5jhmblIJBpsIIgiNVwQkU3qtKo7BPI5y1cfIanlbMMaJEQAA20kHKBAd3jcRO8wI5TlNCm5N8i8n/2Q==" alt="Esfirra de Carne Aberta">
+                    <h3>churros de nutella</h3>
+                    <p>Massa crocante com um recheio saboroso de nutella.</p>
+                    <p class="preco">R$ 1,50 cada</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                </div>
+                <div class="flavor-item" data-id="croquete-de-carne-moida" data-nome="Croquete de carne moida" data-preco="1.00">
+                    <img src="https://thf.bing.com/th/id/OIP.sfTdjaHUxfdYInlP3NUb8wHaEK?w=281&h=180&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" alt="Croquete de carne moida">
+                    <h3>Croquete de carne moida</h3>
+                    <p>Uma opção leve e saborosa, com temperos e especiarias.</p>
+                    <p class="preco">R$ 1,00</p>
+                    <div class="add-buttons">
+                        <button class="add-to-cart-btn" data-quantity="10">+10</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <h2>Fale Conosco</h2>
+            <p>Tem alguma pergunta, sugestão ou quer fazer um pedido? Preencha o formulário abaixo ou entre em contato pelos nossos canais.</p>
+            <form action="#" method="POST">
+                {% csrf_token %} <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="https://wa.me/5522998682950?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20mini%20salgados">Enviar Mensagem</button>
+            </form>
+        </section>
+
+        <section class="contact-info">
+            <h2>Nossos Contatos</h2>
+            <p><strong>Telefone:</strong> (22) 99868-2950</p>
+            <p><strong>Email:</strong> Dacasasalgados@ymail.com</p>
+            <p><strong>Endereço:</strong> Rua 10 de outubro, s/n, Amparo, Nova Friburgo</p>
+            <div class="social-media">
+                <a href="https://wa.me/5522998682950?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20mini%20salgados!" target="_blank" class="whatsapp-button">
+                    <img src="https://portais.univasf.edu.br/programadegestao/imagens/icon-whatsapp.png/@@images/5799978b-ce74-4807-9b1b-18871680e34b.png" alt="WhatsApp">
+                </a>
+                <a href="https://www.instagram.com/dacasasalgados6?igsh=MTM4eHljaHlwOGFrbw==" target="_blank"><img src="https://icones.pro/wp-content/uploads/2021/02/instagram-icone-noir.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/share/1CYaQcri6D/" target="_blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn-awHd5KP3elZ8x8bMXkNazB-Np34d9NwKA&s" alt="Instagram">
+                </a>
+            </div>
+        </section>
+
+    </main>
+    
+    <script>
+        // JavaScript Incorporado para sabores.html
+        document.addEventListener('DOMContentLoaded', () => {
+            const cart = []; // Array para armazenar os itens do carrinho
+            const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+            const cartSidebar = document.getElementById('cart-sidebar');
+            const cartItemsList = document.getElementById('cart-items');
+            const cartTotalSpan = document.getElementById('cart-total');
+            const checkoutButton = document.getElementById('checkout-btn');
+            const closeCartButton = document.getElementById('close-cart-btn');
+
+            function openCart() {
+                cartSidebar.classList.add('open');
+            }
+
+            function closeCart() {
+                cartSidebar.classList.remove('open');
+            }
+
+            function updateCartDisplay() {
+                cartItemsList.innerHTML = '';
+                let total = 0;
+
+                if (cart.length === 0) {
+                    cartItemsList.innerHTML = '<li>Nenhum item no carrinho.</li>';
+                } else {
+                    cart.forEach(item => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `
+                            <span class="cart-item-name">${item.nome} x ${item.quantidade}</span>
+                            <span>R$ ${(item.preco * item.quantidade).toFixed(2).replace('.', ',')}</span>
+                            <div class="cart-item-controls">
+                                <button class="cart-item-add-10" data-id="${item.id}">+10</button>
+                                <button class="cart-item-remove-10" data-id="${item.id}">-10</button>
+                                <button class="cart-item-remove-all" data-id="${item.id}">Remover</button>
+                            </div>
+                        `;
+                        cartItemsList.appendChild(li);
+                        total += item.preco * item.quantidade;
+                    });
+                }
+                cartTotalSpan.textContent = `R$ ${total.toFixed(2).replace('.', ',')}`;
+            }
+
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const itemElement = event.target.closest('.flavor-item');
+                    const itemId = itemElement.dataset.id;
+                    const itemNome = itemElement.dataset.nome;
+                    const itemPreco = parseFloat(itemElement.dataset.preco);
+                    const quantityToAdd = parseInt(event.target.dataset.quantity);
+
+                    const existingItem = cart.find(item => item.id === itemId);
+
+                    if (existingItem) {
+                        existingItem.quantidade += quantityToAdd;
+                    } else {
+                        cart.push({
+                            id: itemId,
+                            nome: itemNome,
+                            preco: itemPreco,
+                            quantidade: quantityToAdd
+                        });
+                    }
+
+                    updateCartDisplay();
+                    openCart();
+                    alert(`"${itemNome}" adicionado ao carrinho!`);
+                });
+            });
+
+            cartItemsList.addEventListener('click', (event) => {
+                const button = event.target;
+                const itemIdToModify = button.dataset.id;
+                const itemIndex = cart.findIndex(item => item.id === itemIdToModify);
+
+                if (itemIndex > -1) {
+                    const item = cart[itemIndex];
+                    if (button.classList.contains('cart-item-add-10')) {
+                        item.quantidade += 10;
+                    } else if (button.classList.contains('cart-item-remove-10')) {
+                        item.quantidade -= 10;
+                        if (item.quantidade <= 0) {
+                            cart.splice(itemIndex, 1);
+                        }
+                    } else if (button.classList.contains('cart-item-remove-all')) {
+                        cart.splice(itemIndex, 1);
+                    }
+                }
+                
+                updateCartDisplay();
+                if (cart.length === 0) {
+                    closeCart();
+                }
+            });
+
+            checkoutButton.addEventListener('click', () => {
+                if (cart.length === 0) {
+                    alert('Seu carrinho está vazio. Adicione alguns salgados primeiro!');
+                    return;
+                }
+
+                let orderSummary = 'Olá, gostaria de fazer o seguinte pedido:\n\n';
+                let totalOrderPrice = 0;
+
+                cart.forEach(item => {
+                    orderSummary += `${item.nome} x ${item.quantidade} = R$ ${(item.preco * item.quantidade).toFixed(2).replace('.', ',')}\n`;
+                    totalOrderPrice += item.preco * item.quantidade;
+                });
+
+                orderSummary += `\nTotal Geral: R$ ${totalOrderPrice.toFixed(2).replace('.', ',')}`;
+
+                const whatsappNumber = '5522998682950'; // SEU NÚMERO DE WHATSAPP AQUI
+                const encodedMessage = encodeURIComponent(orderSummary + '\n\nPor favor, confirme meu pedido. Obrigado!');
+                const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+                if (confirm(`${orderSummary}\n\nDeseja finalizar o pedido via WhatsApp?`)) {
+                    window.open(whatsappLink, '_blank');
+                    cart.length = 0;
+                    updateCartDisplay();
+                    closeCart();
+                }
+            });
+
+            closeCartButton.addEventListener('click', closeCart);
+            updateCartDisplay();
+        });
+    </script>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <h3>Seu Carrinho</h3>
+        <ul id="cart-items"></ul>
+        <p>Total: <span id="cart-total">R$ 0,00</span></p>
+        <button id="checkout-btn">Finalizar Pedido</button>
+        <button id="close-cart-btn">Fechar Carrinho</button>
+    </div>
+</body>
+</html>

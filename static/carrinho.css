@@ -1,0 +1,94 @@
+/* Estilos para o Carrinho Lateral */
+.cart-sidebar {
+    position: fixed; /* Fixa o elemento na tela */
+    top: 0;
+    right: -350px; /* Esconde o carrinho fora da tela por padrão */
+    width: 300px; /* Largura do carrinho */
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidade */
+    padding: 20px;
+    box-sizing: border-box; /* Garante que o padding não afete a largura */
+    transition: right 0.3s ease-in-out; /* Adiciona uma transição suave ao abrir/fechar */
+    z-index: 1000; /* Garante que o carrinho fique acima de outros elementos */
+    overflow-y: auto; /* Adiciona barra de rolagem se o conteúdo for muito longo */
+}
+
+/* Classe para mostrar o carrinho */
+.cart-sidebar.open {
+    right: 0; /* Move o carrinho para a tela */
+}
+
+.cart-sidebar h3 {
+    color: #FF6347; /* Cor do título */
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.cart-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+    max-height: 70%;
+    overflow-y: auto;
+}
+
+.cart-sidebar ul li {
+    display: flex; /* Alinha os itens na horizontal */
+    justify-content: space-between; /* Espaço entre o nome e o preço */
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+    font-size: 0.95rem;
+}
+
+.cart-sidebar ul li:last-child {
+    border-bottom: none;
+}
+
+.cart-item-name {
+    flex-grow: 1;
+    margin-right: 10px;
+}
+
+.cart-item-price {
+    font-weight: bold;
+}
+
+.cart-sidebar p {
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 20px;
+}
+
+.cart-sidebar button {
+    display: block; /* Cada botão em uma nova linha */
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#checkout-btn {
+    background: #25D366; /* Cor do botão de finalização do pedido (verde do WhatsApp) */
+    color: #fff;
+}
+
+#checkout-btn:hover {
+    background: #1DA851;
+}
+
+#close-cart-btn {
+    background: #ccc;
+    color: #333;
+}
+
+#close-cart-btn:hover {
+    background: #bbb;
+}

@@ -1,0 +1,41 @@
+{% extends 'seu_app/base.html' %}
+{% load static %}
+
+{% block title %}Contato - Mini Salgados{% endblock %}
+{% block header_title %}Entre em Contato{% endblock %}
+
+{% block content %}
+<section class="contact-form">
+    <h2>Fale Conosco</h2>
+    <p>Tem alguma pergunta, sugestão ou quer fazer um pedido? Preencha o formulário abaixo ou entre em contato pelos nossos canais.</p>
+    <form action="#" method="POST">
+        {% csrf_token %} <div class="form-group">
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="message">Mensagem:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Enviar Mensagem</button>
+    </form>
+</section>
+
+<section class="contact-info">
+    <h2>Nossos Contatos</h2>
+    <p><strong>Telefone:</strong> (22) 99868-2950</p>
+    <p><strong>Email:</strong> marciopaixo@ymail.com</p>
+    <p><strong>Endereço:</strong> Rua dos Salgados, 123, Bairro Saboroso, Cidade Maravilhosa</p>
+    <div class="social-media">
+        <a href="https://wa.me/5522999999999?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20mini%20salgados!" target="_blank" class="whatsapp-button">
+            <img src="{% static 'seu_app/images/whatsapp.png' %}" alt="WhatsApp"> Enviar Mensagem via WhatsApp
+        </a>
+        <a href="https://www.instagram.com/dacasasalgados6?igsh=MTM4eHljaHlwOGFrbw==" target="_blank"><img src="{% static 'seu_app/images/instagram.png' %}" alt="Instagram"></a>
+        <a href="#" target="_blank"><img src="{% static 'seu_app/images/facebook.png' %}" alt="Facebook"></a>
+    </div>
+</section>
+{% endblock %}
